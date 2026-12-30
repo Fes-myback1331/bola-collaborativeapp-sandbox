@@ -25,4 +25,4 @@ The laboratory models an insecure parameter trust flaw within a transaction proc
 
 ## I have created the video if you are confused.
 
-https://youtubeshit.
+[BOLA Video](https://www.youtube.com/watch?v=2C69YhywKs0)
